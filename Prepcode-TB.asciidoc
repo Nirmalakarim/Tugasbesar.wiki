@@ -1,7 +1,7 @@
 Nama Kelompok TB PBO Java :
 	
-Nirmala Rizka Karim        (201410370311015)
-Dini Saputri Yanianti      (201410370311005)
+Nirmala Rizka Karim       (201410370311015)
+Dini Saputri Yanianti     (201410370311005)
 Rachmadani Dwi AP         (201410370311010)
 
 
@@ -37,6 +37,7 @@ Private Int	jendela
 Private Int	sirkulasi_udara
 Private String	kondisi
 
+
 Tampil ()	
 Deklarasi_lingkungan	
 Deklarasi_Kenyamanan	
@@ -44,95 +45,85 @@ Deklarasi_kondisi
 Deklarasi_fasilitas	
 Login	
 
+
 Setget Fasilitas	Setget Lingkungan	Setget Kenyamanan
-kondisisteker	atap	kekokohan
-kondisikabelLCD	dinding	kunci_pintu
-kondisilampu	lantai	kunci_jendela
-kondisikipasangin	jendela	bahaya
-kondisiAC	pintu	kebisingan
-kondisiCCTV		bau
-posisikabelLCD		kebocoran
-posisilampu		kerusakan
-posisikipasangin		keausan
-posisiAC		kebisingan
-	
-Method (class FASILITAS)		analisis
-String JumlahSteker ()	Jumlahsteker()>=4	Sesuai/tidak sesuai
-String posisiSteker ()	Posisisteker()>=1&&test.Posisisteker()<=2	Sesuai/tidak sesuai
-String JumlahKabelLCD()	JumlahkabelLCD()>=1	Sesuai/tidak sesuai
-String PosisiKabelLCD()	Pilih_posisikabel()==PosisikabelLCD	Sesuai/tidak sesuai
-String JumlahLampu()	Jumlahlampu()>=18	Sesuai/tidak sesuai
-String PosisiLampu()	Pilih_posisilampu()==tPosisilampu	Sesuai/tidak sesuai
-String JumlahKipasAngin()	Jumlahkipasangin()>=2	Sesuai/tidak sesuai
-String PosisiKipasAngin()	Pilih_posisikipas()==getPosisikipasangin	Sesuai/tidak sesuai
-String JumlahAC()	JumlahAC()>=1	Sesuai/tidak sesuai
-String PosisiAC()	Pilih_posisiac()==PosisiAC	Sesuai/tidak sesuai
-String JumlahCCTV()	JumlahCCTV()==2	Sesuai/tidak sesuai
-String PosisiCCTV()	PosisiCCTV()==1&&test.PosisiCCTV()==3	Sesuai/tidak sesuai
-String SSID()	SSID()==1	Sesuai/tidak sesuai
-String loginusername()	Test,getPilih_username() .equals(getUsername	Sesuai/tidak sesuai
-String loginpasword()	test.getPilih_pasword().equals(getPasword	Sesuai/tidak sesuai
+kondisisteker	             atap	            kekokohan
+kondisikabelLCD	            dinding                kunci_pintu
+kondisilampu	            lantai	           kunci_jendela
+kondisikipasangin           jendela	             bahaya
+kondisiAC	            pintu	           kebisingan
+kondisiCCTV		     bau
+posisikabelLCD		   kebocoran
+posisilampu		   kerusakan
+posisikipasangin	    keausan
+posisiAC		  kebisingan
 
-Method (class IDENTITAS KONDISI)		analisis
-double luas ()		
-String bentuk()	test.getPanjang_ruang()!=luas	persegi panjang dan sesuai/bukan persegi panjang
-double rasio()		
-String analisisPintuDanJendela()	test.getJumlah_pintu() >=2&&test.getJumlah_jendela()>=1	Sesuai/tidak sesuai
-String Analisis_rasio()	rasio()>=0.5	Sesuai/tidak sesuai
 
-Method (LINGKUNGAN)		analisis
-String pencayahan()	test.getPencayahan()>=250 && test.getPencayahan()<=350	Sesuai/tidak sesuai
-String kelembapan()	test.getKelembapan()>=70 && test.getKelembapan()<=80	Sesuai/tidak sesuai
-String suhu()	test.getSuhu()>=25 && test.getSuhu()<=35	Sesuai/tidak sesuai
 
-Method (KENYAMANAN)		analisis
+Method (class FASILITAS)		                                            analisis
+String JumlahSteker ()	        Jumlahsteker()>=4	                                Sesuai/tidak sesuai
+String posisiSteker ()	        Posisisteker()>=1&&test.Posisisteker()<=2	        Sesuai/tidak sesuai
+String JumlahKabelLCD()	        JumlahkabelLCD()>=1	                                Sesuai/tidak sesuai
+String PosisiKabelLCD()	        Pilih_posisikabel()==PosisikabelLCD	                Sesuai/tidak sesuai
+String JumlahLampu()	        Jumlahlampu()>=18	                                Sesuai/tidak sesuai
+String PosisiLampu()	        Pilih_posisilampu()==tPosisilampu	                Sesuai/tidak sesuai
+String JumlahKipasAngin()	Jumlahkipasangin()>=2	                                Sesuai/tidak sesuai
+String PosisiKipasAngin()	Pilih_posisikipas()==getPosisikipasangin	        Sesuai/tidak sesuai
+String JumlahAC()	        JumlahAC()>=1	                                        Sesuai/tidak sesuai
+String PosisiAC()	        Pilih_posisiac()==PosisiAC	                        Sesuai/tidak sesuai
+String JumlahCCTV()	        JumlahCCTV()==2	                                        Sesuai/tidak sesuai
+String PosisiCCTV()	        PosisiCCTV()==1&&test.PosisiCCTV()==3	                Sesuai/tidak sesuai
+String SSID()	                 SSID()==1	                                        Sesuai/tidak sesuai
+String loginusername()	       Test,getPilih_username() .equals(getUsername	        Sesuai/tidak sesuai
+String loginpasword()	       test.getPilih_pasword().equals(getPasword	        Sesuai/tidak sesuai
+
+
+Method (class IDENTITAS KONDISI)		                                           analisis
+- double luas ()		
+- String bentuk()	                       test.getPanjang_ruang()!=luas	          persegi panjang dan sesuai/bukan persegi panjang
+- double rasio()		
+- String analisisPintuDanJendela()	test.getJumlah_pintu() >=2&&test.getJumlah_jendela()>=1	Sesuai/tidak sesuai
+- String Analisis_rasio()	rasio()>=0.5	                                                 Sesuai/tidak sesuai
+
+
+Method (LINGKUNGAN)		                                                                 analisis
+- String pencayahan()	test.getPencayahan()>=250 && test.getPencayahan()<=350	          Sesuai/tidak sesuai- 
+- String kelembapan()	test.getKelembapan()>=70 && test.getKelembapan()<=80	          Sesuai/tidak sesuai
+- String suhu()    	test.getSuhu()>=25 && test.getSuhu()<=35	                  Sesuai/tidak sesuai
+
+
+Method (KENYAMANAN)		                                                                    analisis
 String kunci()	test.getPilih_kuncipintu()==getKunci_pintu() &&test.getPilih_kuncijendela()==getKunci_jendela	Sesuai/tidak sesuai
+
 
 @Override
 •	abstract
-CLASS	STRING()	PILIHAN
-Fasilitas	String1	getKondisisteker
-Fasilitas	String2	getKondisikabelLCD
-Fasilitas	String3	getKondisilampu
-Fasilitas	String4	getKondisikipasangin
-Fasilitas	String5	getKondisiAC
-Fasilitas	String6	getKondisiCCTV
-•	abstract
-CLASS	STRING()	PILIHAN
-Lingkungan	String1	getLantai
-Lingkungan	String2	getDinding
-Lingkungan	String3	getAtap
-Lingkungan	String4	getPintu
-Lingkungan	String5	getJendela
-Lingkungan	String6	getSirkulasi_udara
+CLASS	        STRING()	PILIHAN
+Fasilitas	String1	    getKondisisteker
+Fasilitas	String2	    getKondisikabelLCD
+Fasilitas	String3	    getKondisilampu
+Fasilitas	String4     getKondisikipasangin
+Fasilitas	String5	    getKondisiAC
+Fasilitas	String6	    getKondisiCCTV
 
 •	abstract
-CLASS	STRING()	PILIHAN
-Kenyamanan	String1	getKebisingan
-Kenyamanan	String2	getBau
-Kenyamanan	String3	getKebocoran
-Kenyamanan	String4	getKeausan
-Kenyamanan	String5	getKerusakan
-Kenyamanan	String6	getKekokohan
-Kenyamanan	String7	getBahaya
+CLASS	       STRING()	   PILIHAN
+Lingkungan	String1	   getLantai
+Lingkungan	String2	   getDinding
+Lingkungan	String3	   getAtap
+Lingkungan	String4	   getPintu
+Lingkungan	String5	   getJendela
+Lingkungan	String6	   getSirkulasi_udara
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+•	abstract
+CLASS	        STRING()	PILIHAN
+Kenyamanan	String1  	getKebisingan
+Kenyamanan	String2	        getBau
+Kenyamanan	String3	        getKebocoran
+Kenyamanan	String4	        getKeausan
+Kenyamanan	String5	        getKerusakan
+Kenyamanan	String6	        getKekokohan
+Kenyamanan	String7	        getBahaya
 
 
 
@@ -170,13 +161,6 @@ analisis keamanan () digunakan untuk menganalisis keamanan ruang kelas, apakah a
 •	Login
 Username : untuk memasukan nama pengguna untuk menggunakan sistem
 Password : untuk memasukan kata sandi agar dapat berjalan ke menu selanjutnya
-
-
-
-
-
-
-
 
 
 
